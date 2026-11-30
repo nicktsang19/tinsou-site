@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Tinsou 听述 · 听得清，说得出</title>
+<meta name="description" content="Tinsou 听述：一款把「听」和「说」放在一起练的英语学习 App。听力选义 / 听写 / 自评，口语看中文说英文，离线可用，买断制。" />
+<meta name="theme-color" content="#F6F8F4" />
+<link rel="icon" href="assets/favicon.png" />
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+<style>
+  :root{
+    --green:#3E9B4F; --green-soft:#EDF7EF;
+    --orange:#EF7A22; --orange-soft:#FFF3E9;
+    --ink:#1F2A37; --muted:#6B7684; --line:#E6EAEE;
+    --bg:#F6F8F4; --card:#FFFFFF;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.65; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:0 20px}
+  header{padding:44px 0 8px;text-align:center}
+  .logo{
+    display:block;width:84px;height:84px;margin:0 auto 16px;
+    border-radius:22px;background:#fff;
+    box-shadow:0 10px 24px rgba(31,42,55,.12);
+  }
+  h1{font-size:30px;line-height:1.25;margin:0 0 6px;letter-spacing:.5px}
+  h1 .en{
+    background:linear-gradient(90deg,var(--green),var(--orange));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .slogan{color:var(--muted);margin:0 0 4px;font-size:16px}
+  .meta{color:var(--muted);font-size:13px}
+  .hero-cta{margin:26px 0 10px;display:flex;flex-direction:column;gap:10px;align-items:center}
+  .btn{
+    display:inline-block;padding:14px 30px;border-radius:14px;
+    background:var(--green);color:#fff;text-decoration:none;font-weight:600;
+    box-shadow:0 8px 20px rgba(62,155,79,.22);
+  }
+  .btn.secondary{background:#fff;color:var(--ink);border:1px solid var(--line);box-shadow:none;font-weight:500}
+  .hint{font-size:12px;color:var(--muted)}
+  section{margin:34px 0}
+  h2{font-size:19px;margin:0 0 14px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:16px;
+    padding:16px 16px 14px;
+  }
+  .card .tag{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:34px;height:34px;border-radius:10px;margin-bottom:10px;font-size:16px;
+  }
+  .tag.g{background:var(--green-soft);color:var(--green)}
+  .tag.o{background:var(--orange-soft);color:var(--orange)}
+  .card h3{margin:0 0 4px;font-size:15px}
+  .card p{margin:0;color:var(--muted);font-size:13.5px}
+  .stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+  .stat{
+    flex:1 1 140px;background:#fff;border:1px solid var(--line);border-radius:14px;
+    padding:12px 14px;
+  }
+  .stat b{display:block;font-size:20px}
+  .stat span{color:var(--muted);font-size:12.5px}
+  .note{background:var(--green-soft);border-radius:14px;padding:14px 16px;font-size:13.5px;color:#2b6b3a}
+  footer{
+    margin:44px 0 0;padding:22px 0 40px;border-top:1px solid var(--line);
+    color:var(--muted);font-size:13px;
+  }
+  footer a{color:var(--muted)}
+  .links{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:8px}
+  @media (prefers-color-scheme: dark){
+    :root{--bg:#12161A;--card:#1A2026;--ink:#E8EDF2;--muted:#9AA5B1;--line:#2A323A;--green-soft:#16281B;--orange-soft:#2A1D12;}
+    .btn.secondary{background:var(--card)}
+    .note{color:#BFE3C8}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <img class="logo" src="assets/logo.png" width="84" height="84" alt="Tinsou 听述 图标" />
+    <h1><span class="en">Tinsou</span> 听述</h1>
+    <p class="slogan">听得清，说得出</p>
+    <p class="meta">安卓 APK · v0.23.1 · 离线可用 · 买断制</p>
+  </header>
+
+  <div class="hero-cta">
+    <a class="btn" href="https://github.com/nicktsang19/tinsou-site/releases/download/v0.23.1/tinsou-v0.23.1.apk" download>下载安卓版 APK</a>
+    <a class="btn secondary" href="#features">看看能练什么</a>
+    <span class="hint">目前仅发布 Android；iOS 版本在计划中。安装包约 60 MB。</span>
+  </div>
+
+  <section id="features">
+    <h2>两个模块，一套闭环</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="tag g">🎧</div>
+        <h3>听力练习</h3>
+        <p>听发音 → 选意思 / 听写 / 自评。答对进下一张，答错原地重试，错题按 30% 配额穿插进每天的计划。</p>
+      </div>
+      <div class="card">
+        <div class="tag o">🗣️</div>
+        <h3>口语练习</h3>
+        <p>看中文 → 说/写英文。宽容判分（同义改写、缩写差异不会误判），配参考译文与标准发音。</p>
+      </div>
+      <div class="card">
+        <div class="tag g">📅</div>
+        <h3>每日计划与打卡</h3>
+        <p>每天练多少个自己定；当天只推「计划 − 已练」，练满即停。日历一眼看出哪天练了听力、哪天练了口语。</p>
+      </div>
+      <div class="card">
+        <div class="tag o">📴</div>
+        <h3>离线优先</h3>
+        <p>学习记录只存在你的手机里，不注册、不登录、不收集个人信息。没有网络也能练。</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>自带内容</h2>
+    <div class="stats">
+      <div class="stat"><b>22,599</b><span>听力词库（中考/高考/四六级/考研/雅思/托福/短语）</span></div>
+      <div class="stat"><b>1,013</b><span>听力对话（专业场景 + 真实语料）</span></div>
+      <div class="stat"><b>2,250</b><span>口语句（高频句式/逻辑/长难句/考试/真实语料）</span></div>
+      <div class="stat"><b>0</b><span>服务器与账号：数据全部在本机</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>怎么收费</h2>
+    <div class="note">
+      买断制：免费版每天可练 20 个单元，完整功能都能体验；
+      <b>¥68 一次买断</b>解锁全部材料与不限量，后续 2 年新增语料免费。
+      没有订阅、不会自动续费。
+    </div>
+  </section>
+
+  <section>
+    <h2>内容来源</h2>
+    <p style="color:var(--muted);font-size:13.5px;margin:0">
+      词库来自开源项目 qwerty-learner（MIT）；真实语料来自 Tatoeba（CC BY 2.0 FR），
+      句子版权归各贡献者所有；高频句式 / 逻辑连接 / 长难句 / 考试口语为原创示例句。
+    </p>
+  </section>
+
+  <footer>
+    <div class="links">
+      <a href="privacy.html">隐私政策</a>
+      <a href="mailto:3162464170@qq.com">意见反馈</a>
+      <a href="version.json">版本信息</a>
+    </div>
+    <div>© 2026 Tinsou 听述 · 仅发布 Android</div>
+    <div>Tatoeba sentences are licensed under CC BY 2.0 FR.</div>
+  </footer>
+
+</div>
+</body>
+</html>
+
+

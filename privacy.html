@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>隐私政策 · Tinsou 听述</title>
+<meta name="theme-color" content="#F6F8F4" />
+<link rel="icon" href="assets/favicon.png" />
+<style>
+  :root{
+    --green:#3E9B4F; --ink:#1F2A37; --muted:#6B7684; --line:#E6EAEE;
+    --bg:#F6F8F4; --card:#FFFFFF; --soft:#EDF7EF;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);line-height:1.75;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    -webkit-text-size-adjust:100%;
+  }
+  .wrap{max-width:720px;margin:0 auto;padding:28px 20px 56px}
+  a{color:var(--green)}
+  h1{font-size:24px;margin:0 0 6px}
+  .meta{color:var(--muted);font-size:13px;margin:0 0 22px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:0 0 14px}
+  h2{font-size:16px;margin:26px 0 8px}
+  ul{padding-left:20px;margin:6px 0}
+  li{margin:6px 0}
+  .note{background:var(--soft);border-radius:14px;padding:14px 16px;font-size:14px;color:#2b6b3a}
+  footer{margin-top:32px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+  @media (prefers-color-scheme: dark){
+    :root{--bg:#12161A;--card:#1A2026;--ink:#E8EDF2;--muted:#9AA5B1;--line:#2A323A;--soft:#16281B}
+    .note{color:#BFE3C8}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Tinsou 听述 隐私政策</h1>
+  <p class="meta">生效日期：2026-11-27 ｜ 适用版本：v0.23.1</p>
+
+  <div class="note">
+    一句话版本：我们不要求注册、不收集你的个人信息；学习记录只存在你自己的手机里。
+    只有两种情况会联网：系统语音不可用时的发音兜底，以及你主动点「检查更新」。
+  </div>
+
+  <h2>1. 我们收集哪些信息</h2>
+  <ul>
+    <li>不收集：姓名、手机号、邮箱、位置、通讯录、相册、设备唯一标识。</li>
+    <li>不投放广告，不做用户画像，不使用 Cookie 或第三方统计 SDK。</li>
+    <li>只在本机保存：学习记录（练过哪些单元、对错次数、时间）、你导入的材料、设置（每日计划、发音方式、界面偏好）。
+        这些数据保存在 App 私有目录，其他 App 无法读取，我们的服务器上也没有副本。</li>
+  </ul>
+
+  <h2>2. 什么时候会联网，发了什么</h2>
+  <ul>
+    <li><b>① 发音兜底</b>：当手机系统语音（TTS）不可用时，App 会把当前要读的单词或句子文本发送到
+        有道词典 / 百度翻译 / Google 的公开发音接口，换回一段音频。不发送设备信息，不发送学习记录。
+        音频首次下载后缓存在本机。</li>
+    <li><b>② 检查更新</b>：你点「关于 → 检查更新」时，App 会 GET 一份版本清单
+        （https://nicktsang19.github.io/tinsou-site/version.json）。请求里只有默认的 HTTP 头，不包含任何个人数据；
+        服务器会看到你的 IP（任何联网请求都一样），我们不做留存分析。</li>
+    <li><b>③ 崩溃上报</b>：当前公开发布的安装包<b>未启用</b>远端崩溃上报，只在本机写一份崩溃日志
+        （不超过 64 KB，用于排查），不会上传到任何服务器。若未来某个安装包启用了（App「关于」页会显示
+        「已启用」），届时的上报内容仅为：错误堆栈、App 版本、系统版本、设备型号；不包含学习内容、
+        账号、位置、通讯录，也不附带截图和界面层级。</li>
+  </ul>
+
+  <h2>3. 需要哪些系统权限</h2>
+  <ul>
+    <li>网络（INTERNET）：仅用于上面第 2 条的发音兜底和检查更新。</li>
+    <li>除此之外没有申请任何需要用户授权的敏感权限：存储、相机、麦克风、位置、通讯录都没有。
+        导入文件时由系统文件选择器完成，App 只读取你主动选中的那个文件。</li>
+  </ul>
+
+  <h2>4. 用到的第三方组件</h2>
+  <ul>
+    <li>flutter_tts：调用系统自带语音引擎，纯本地。</li>
+    <li>audioplayers：播放缓存下来的发音音频和答题音效。</li>
+    <li>sqflite / shared_preferences：本机数据库与设置存储。</li>
+    <li>sentry_flutter（可选）：只有构建时配置了 DSN 才会启用，见第 2 条第 ③ 项。</li>
+    <li>url_launcher：打开官网、隐私政策、应用商店等外部链接。</li>
+  </ul>
+
+  <h2>5. 数据保存与删除</h2>
+  <ul>
+    <li>所有学习数据只保存在本机，没有云端账号，也没有服务端备份。</li>
+    <li>删除方式：在系统里卸载 App 即删除全部数据；也可以在「统计与备份」里导出 JSON 备份后自行留存，
+        再用导入恢复。</li>
+    <li>我们不提供「注销账号」，因为本来就没有账号。</li>
+  </ul>
+
+  <h2>6. 未成年人</h2>
+  <p>App 不面向 13 岁以下儿童单独收集任何信息；由于不收集个人信息，未成年人也可以在家长指导下使用。</p>
+
+  <h2>7. 政策变更</h2>
+  <p>如果将来新增会采集数据的功能（例如可选云同步），我们会在 App 内弹窗说明并更新本页，
+     同时提高版本号；继续使用即表示你接受更新后的政策。</p>
+
+  <h2>8. 联系我们</h2>
+  <ul>
+    <li>邮箱：<a href="mailto:3162464170@qq.com">3162464170@qq.com</a></li>
+    <li>官网：<a href="https://nicktsang19.github.io/tinsou-site">https://nicktsang19.github.io/tinsou-site</a></li>
+  </ul>
+
+  <div class="card" style="margin-top:22px">
+    这份政策是按当前版本的实际代码行为写的：只声明了网络权限，没有需要用户授权的敏感权限；
+    联网点只有发音兜底、检查更新（以及可选的崩溃上报）。如果以后改了行为，会同步改这一页。
+  </div>
+
+  <footer>
+    © 2026 Tinsou 听述 · <a href="index.html">返回首页</a>
+  </footer>
+</div>
+</body>
+</html>
+

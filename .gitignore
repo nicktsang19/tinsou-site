@@ -1,0 +1,5 @@
+# 安装包走 GitHub Releases，不进仓库
+*.apk
+# 本地预览脚本产生的临时文件
+.DS_Store
+Thumbs.db
