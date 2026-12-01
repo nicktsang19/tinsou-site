@@ -1,5 +1,7 @@
 # Tinsou 听述 · 官网
 
+> App 的完整介绍（功能 / 技术栈 / 隐私 / 许可 / 测试）见 [APP.md](./APP.md)。
+
 [Tinsou 听述](https://tinsouapp.com/) 是一款把「听」和「说」放在一起练的英语学习 App 的官网。
 纯静态页面（无框架、无外链 CDN、无字体下载），托管在 GitHub Pages + 自有域名，不需要服务器。
 
