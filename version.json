@@ -1,6 +1,6 @@
 {
-  "version": "0.24.1",
-  "versionCode": 29,
-  "url": "https://github.com/nicktsang19/tinsou-site/releases/download/v0.24.1/tinsou-v0.24.1.apk",
-  "notes": "日历改为完成计划才上色；品牌域名 tinsouapp.com 与邮箱 hi@tinsouapp.com 上线准备。"
+  "version": "0.25.0",
+  "versionCode": 30,
+  "url": "https://github.com/nicktsang19/tinsou-site/releases/download/v0.25.0/tinsou-v0.25.0.apk",
+  "notes": "官网正式启用 https://tinsouapp.com；检查更新切到自有域名；日历改为完成计划才上色。"
 }
