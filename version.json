@@ -1,6 +1,6 @@
 {
-  "version": "0.24.0",
-  "versionCode": 28,
-  "url": "https://github.com/nicktsang19/tinsou-site/releases/download/v0.24.0/tinsou-v0.24.0.apk",
-  "notes": "听力词库扩到 17 套 / 65,140 词（新增 GMAT、GRE、SAT、专四、专八、商务英语、BEC 高级、人教版 3-9 年级、王陆雅思王听力语料库）；修复只练一部分时日历不上色。"
+  "version": "0.24.1",
+  "versionCode": 29,
+  "url": "https://github.com/nicktsang19/tinsou-site/releases/download/v0.24.1/tinsou-v0.24.1.apk",
+  "notes": "日历改为完成计划才上色；品牌域名 tinsouapp.com 与邮箱 hi@tinsouapp.com 上线准备。"
 }
