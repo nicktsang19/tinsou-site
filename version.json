@@ -1,6 +1,6 @@
 {
-  "version": "0.25.0",
-  "versionCode": 30,
-  "url": "https://github.com/nicktsang19/tinsou-site/releases/download/v0.25.0/tinsou-v0.25.0.apk",
-  "notes": "官网正式启用 https://tinsouapp.com；检查更新切到自有域名；日历改为完成计划才上色。"
+  "version": "0.26.0",
+  "versionCode": 31,
+  "url": "https://github.com/nicktsang19/tinsou-site/releases/download/v0.26.0/tinsou-v0.26.0.apk",
+  "notes": "v0.26.0 主要变化：\n- 口语拼写改版：按句子单词数画横杠，逐词判定（整词对变绿、错变红，自动跳下一格），支持看答案\n- 修复连续天数：改成「完成当天计划」口径，断档后首日显示 1 天\n- 修复材料库返回后跳回最顶层\n- 全局简洁化：删掉日历/转盘/练习页的解释性小字\n- 添加材料：下线音频听力材料导入；释义补齐移植到口语\n- 新增口语材料：高频词汇 500 词、常用短句 198 句\n- 重写 README、官网改版"
 }
