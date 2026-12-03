@@ -1,6 +1,6 @@
 {
-  "version": "0.30.1",
-  "versionCode": 36,
-  "url": "https://github.com/nicktsang19/tinsou-site/releases/download/v0.30.1/tinsou-v0.30.1.apk",
-  "notes": "v0.30.1 主要变化：\n- 设置里的 Tinsou Pro 提到最上面，绿橙渐变整块，只显示名字\n- 已激活时首页设置图标左边显示 PRO 徽标（仿多邻国 Super）\n- Pro 页已激活状态卡、输入激活码、付费墙按钮统一绿橙渐变\n- 清理 App 内面向开发者的说明（隐私政策页脚、第三方组件清单等）"
+  "version": "0.30.2",
+  "versionCode": 37,
+  "url": "https://github.com/nicktsang19/tinsou-site/releases/download/v0.30.2/tinsou-v0.30.2.apk",
+  "notes": "v0.30.2 主要变化：\n- 修复拼写模式：键盘收起后，点卡片任意位置都能重新弹出\n- 听力拼写模式改成和口语一样：一条横杠一个词，填满自动跳下一个\n- 播放时声波会跟着起伏，播完自动停\n- 复制激活码后打开 App，Pro 页会提示「一键激活」\n- 新增 tools/发码.bat：双击输入昵称即可生成激活码并复制"
 }
