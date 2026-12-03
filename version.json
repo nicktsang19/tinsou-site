@@ -1,6 +1,6 @@
 {
-  "version": "0.30.2",
-  "versionCode": 37,
-  "url": "https://github.com/nicktsang19/tinsou-site/releases/download/v0.30.2/tinsou-v0.30.2.apk",
-  "notes": "v0.30.2 主要变化：\n- 修复拼写模式：键盘收起后，点卡片任意位置都能重新弹出\n- 听力拼写模式改成和口语一样：一条横杠一个词，填满自动跳下一个\n- 播放时声波会跟着起伏，播完自动停\n- 复制激活码后打开 App，Pro 页会提示「一键激活」\n- 新增 tools/发码.bat：双击输入昵称即可生成激活码并复制"
+  "version": "0.30.3",
+  "versionCode": 38,
+  "url": "https://github.com/nicktsang19/tinsou-site/releases/download/v0.30.3/tinsou-v0.30.3.apk",
+  "notes": "这一版让购买更顺、练字更专心：\n· 设置里的 Tinsou Pro 现在一点就能买，付完页面直接给激活码，复制回来会自动提示「一键激活」\n· 口语和听力的拼写：键盘收起来后，点一下屏幕就能继续输入\n· 听力拼写改成和口语一样的填空横杠，播放时声波会跟着动\n· 打卡日历夜间模式的「未达标」改成灰色，顶部连续天数会跟着今天的状态变色"
 }
