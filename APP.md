@@ -1,5 +1,6 @@
 <!-- 本文件是 Tinsou 听述 App 的 README，同步自开发仓库；App 源码未公开（商业考虑）。 -->
 <!-- 官网源文件在本仓库根目录：index.html / privacy.html / version.json，部署说明见 README.md。 -->
+
 # Tinsou 听述
 
 **听得清，说得出。** 一款把「听」和「说」放在一起练的 Android 英语学习 App。
@@ -12,7 +13,7 @@
 | **口语练习**（橙） | 看中文 → 一个词一条横杠把英文拼出来（整词对变绿、错变红）→ 参考译文 + 标准发音 |
 
 **纯离线、零服务器、零账号**：学习记录和音频都在本机，打包成 APK 直接安装。
-当前版本 **v0.29.0**（versionCode 34）。
+当前版本 **v0.30.0**（versionCode 35）。
 
 - 官网：<https://tinsouapp.com/>
 - 下载：<https://github.com/nicktsang19/tinsou-site/releases/latest>
@@ -124,7 +125,7 @@ flutter build apk --release
 ```powershell
 cd app
 flutter analyze          # 静态检查（0 issue）
-flutter test             # 121 个用例：队列/判分/日历/连续天数/拼写横杠/主题/书名/弹窗主色/练习页截图…
+flutter test             # 138 个用例：队列/判分/日历/连续天数/拼写横杠/主题/书名/弹窗主色/练习页截图…
 
 cd ..
 python tools/scripts/check_speaking_corpus.py   # 口语语料格式 + 全库去重 + 生成说明
