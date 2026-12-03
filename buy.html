@@ -103,8 +103,11 @@
       btn.rel = 'noopener';
       btn.removeAttribute('aria-disabled');
     } else {
-      btn.textContent = '购买通道准备中';
-      hint.innerHTML = '可先发邮件到 <a href="mailto:hi@tinsouapp.com?subject=购买 Tinsou Pro">hi@tinsouapp.com</a>，人工发码';
+      // 还没接发卡平台时不留死路：按钮直接变成邮件购买
+      btn.href = 'mailto:hi@tinsouapp.com?subject=购买 Tinsou Pro';
+      btn.textContent = '邮件购买（人工发码）';
+      btn.removeAttribute('aria-disabled');
+      hint.innerHTML = '购买平台开通中；也可以发邮件到 <a href="mailto:hi@tinsouapp.com?subject=购买 Tinsou Pro">hi@tinsouapp.com</a>，24 小时内回码';
     }
   })();
 </script>
