@@ -1,6 +1,6 @@
 {
-  "version": "0.30.0",
-  "versionCode": 35,
-  "url": "https://github.com/nicktsang19/tinsou-site/releases/download/v0.30.0/tinsou-v0.30.0.apk",
-  "notes": "v0.30.0（商业化）主要变化：\n- 新增 Tinsou Pro：¥68 一次买断（首发 ¥48），取消每天 20 个新单元的上限\n- 免费版：内容全给，每个模块每天 20 个新学单元；复习/收藏/错误不限\n- 新增离线激活码（Ed25519）：设置 → Tinsou Pro → 输入激活码；改一个字符就失效\n- 额度用完时显示付费墙，可直接进入 Pro 页\n- 开发者自测：Pro 页连点版本号 7 次 + 口令（自用不限量）\n- 修复听力「单元识别」：英文句子里的逗号/冒号/省略号不再把一句切成两条\n- 修正主页词书点击区：主页卡片里的书封面 + 书名可以点，进材料库\n- 官网新增「怎么买 · 3 步」"
+  "version": "0.30.1",
+  "versionCode": 36,
+  "url": "https://github.com/nicktsang19/tinsou-site/releases/download/v0.30.1/tinsou-v0.30.1.apk",
+  "notes": "v0.30.1 主要变化：\n- 设置里的 Tinsou Pro 提到最上面，绿橙渐变整块，只显示名字\n- 已激活时首页设置图标左边显示 PRO 徽标（仿多邻国 Super）\n- Pro 页已激活状态卡、输入激活码、付费墙按钮统一绿橙渐变\n- 清理 App 内面向开发者的说明（隐私政策页脚、第三方组件清单等）"
 }
