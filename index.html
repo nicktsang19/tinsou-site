@@ -411,6 +411,8 @@
     background:var(--green-soft);border:1px solid var(--green-line);
     border-radius:18px;padding:22px;
   }
+  .price-col{display:flex;flex-direction:column;gap:14px;min-width:0}
+  .price-buy{width:100%;justify-content:center}
   .price-kicker{font-size:11.5px;font-weight:700;letter-spacing:.11em;color:var(--green-ink)}
   .price{
     display:flex;align-items:flex-start;gap:3px;
@@ -986,12 +988,16 @@
       </div>
 
       <div class="pricing-panel reveal">
-        <div class="price-box">
-          <p class="price-kicker">买断版</p>
-          <p class="price"><span class="price-cur">¥</span>68</p>
-          <p class="price-meta">一次买断 · 无订阅 · 不自动续费</p>
-          <div class="price-sep"></div>
-          <p class="price-free">免费版每天 <b>20</b> 个单元，听力与口语都能练。</p>
+        <div class="price-col">
+          <div class="price-box">
+            <p class="price-kicker">买断版</p>
+            <p class="price"><span class="price-cur">¥</span>68</p>
+            <p class="price-meta">一次买断 · 无订阅 · 不自动续费</p>
+            <div class="price-sep"></div>
+            <p class="price-free">免费版每天 <b>20</b> 个单元，听力与口语都能练。</p>
+          </div>
+          <a class="btn btn-primary price-buy" href="buy.html">立即购买 ¥68</a>
+          <p class="pricing-note" style="text-align:center">首发 ¥48 · 付款后页面直接发码</p>
         </div>
 
         <div class="pricing-body">
@@ -1005,17 +1011,13 @@
           <div style="margin-top:16px;padding:14px 16px;border:1px solid var(--green-line);border-radius:14px;background:var(--card);">
             <p style="margin:0 0 6px;font-size:11.5px;font-weight:700;letter-spacing:.08em;color:var(--green-ink);">买完怎么用 · 3 步</p>
             <ol style="margin:0;padding-left:18px;font-size:12.5px;line-height:1.8;color:var(--muted-2);">
-              <li>点下面的「立即购买」，在购买页付款（微信 / 支付宝）。</li>
+              <li>点左边的「立即购买」，在购买页付款（微信 / 支付宝）。</li>
               <li>付款成功后页面直接显示激活码，点一下「复制」。</li>
-              <li>打开 App → 设置 → Tinsou Pro，会提示「一键激活」，点一下就完成。</li>
+              <li>打开 App → 设置 → 升级 Tinsou Pro，会提示「一键激活」，点一下就完成。</li>
             </ol>
             <p style="margin:8px 0 0;font-size:11.5px;line-height:1.7;color:var(--muted-2);">一码可激活 3 台设备；换手机重新复制一次即可。</p>
           </div>
-          <div class="pricing-cta" style="margin-top:16px">
-            <a class="btn btn-primary" href="buy.html">立即购买 ¥68</a>
-            <p class="pricing-note">首发 ¥48 · 付款后页面直接发码</p>
-          </div>
-          <p class="pricing-note" style="margin-top:10px">已有激活码？打开 App → 设置 → Tinsou Pro，粘贴后点「激活」。</p>
+          <p class="pricing-note" style="margin-top:10px">已有激活码？打开 App → 设置 → 升级 Tinsou Pro，粘贴后点「激活」。</p>
         </div>
       </div>
     </div>
