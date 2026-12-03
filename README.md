@@ -3,13 +3,12 @@
 > App 的完整介绍（功能 / 技术栈 / 隐私 / 许可 / 测试）见 [APP.md](./APP.md)。
 
 [Tinsou 听述](https://tinsouapp.com/) 是一款把「听」和「说」放在一起练的英语学习 App 的官网。
-纯静态页面（无框架、无外链 CDN、无字体下载），托管在 GitHub Pages + 自有域名，不需要服务器。
 
 - **官网**：<https://tinsouapp.com/>
 - **隐私政策**：<https://tinsouapp.com/privacy.html>
-- **版本清单**（App「检查更新」读它）：<https://tinsouapp.com/version.json>
+- **版本清单**：<https://tinsouapp.com/version.json>
 - **下载最新版**：<https://github.com/nicktsang19/tinsou-site/releases/latest>
-- **反馈邮箱**：<hi@tinsouapp.com>（ImprovMX 转发到开发者邮箱）
+- **反馈邮箱**：<hi@tinsouapp.com>
 
 ## 目录
 
