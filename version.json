@@ -1,6 +1,6 @@
 {
-  "version": "0.30.4",
-  "versionCode": 39,
-  "url": "https://tinsouapp.com/download/tinsou-v0.30.4-arm64.apk",
-  "notes": "这一版把购买入口放在最顺手的位置：\n· 设置里的入口改叫「升级 Tinsou Pro」，免费版一眼看到\n· 官网价格卡下面直接就是「立即购买」，付款后页面直接给激活码\n· 复制激活码回到 App，会自动提示「一键激活」"
+  "version": "0.30.5",
+  "versionCode": 40,
+  "url": "https://tinsouapp.com/download/tinsou-v0.30.5-arm64.apk",
+  "notes": "这一版修好了拼写模式最烦人的问题：\n· 拼写填空时，点整张卡片（包括横杠上方的空白）就能把键盘叫回来，听力和口语都改了\n· 已激活页的「永久」改成「永久有效」，去掉前面的小点\n· 官网只保留一个机型（64 位，约 23 MB），下载更快\n· 官网上线 iOS 入口，App Store 上架后可以直接从官网装"
 }
