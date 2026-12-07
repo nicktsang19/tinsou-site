@@ -1,5 +1,5 @@
 <!-- 本文件是 Tinsou 听述 App 的 README，同步自开发仓库；App 源码未公开（商业考虑）。 -->
-<!-- 官网源文件在本仓库根目录：index.html / buy.html / changelog.html / privacy.html / version.json。 -->
+<!-- 官网源文件在本仓库根目录：index.html / buy.html / changelog.html / privacy.html / version.json / download/。 -->
 
 # Tinsou 听述
 
@@ -13,7 +13,7 @@
 | **口语练习**（橙） | 看中文 → 一个词一条横杠把英文拼出来（整词对变绿、错变红）→ 参考译文 + 标准发音 |
 
 **纯离线、零服务器、零账号**：学习记录和音频都在本机，打包成 APK 直接安装。
-当前版本 **v0.30.4**（versionCode 39）。
+当前版本 **v0.30.5**（versionCode 40）。官网下载用 `dist/tinsou-v0.30.4-arm64.apk`（23 MB，64 位机型），旧机型用 `-arm32.apk`；`dist/tinsou-v0.30.4.apk` 是通用包（61 MB，留作备份）。
 
 - 官网：<https://tinsouapp.com/>
 - 下载：<https://github.com/nicktsang19/tinsou-site/releases/latest>
@@ -125,7 +125,7 @@ flutter build apk --release
 ```powershell
 cd app
 flutter analyze          # 静态检查（0 issue）
-flutter test             # 142 个用例：队列/判分/日历/连续天数/拼写横杠/主题/书名/弹窗主色/练习页截图…
+flutter test             # 145 个用例：队列/判分/日历/连续天数/拼写横杠/主题/书名/弹窗主色/练习页截图…
 
 cd ..
 python tools/scripts/check_speaking_corpus.py   # 口语语料格式 + 全库去重 + 生成说明
