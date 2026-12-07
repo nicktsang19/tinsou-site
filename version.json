@@ -1,6 +1,6 @@
 {
-  "version": "0.30.6",
-  "versionCode": 41,
-  "url": "https://tinsouapp.com/download/tinsou-v0.30.6-arm64.apk",
-  "notes": "这一版专门修拼写键盘：\n· 键盘收起来后，点卡片或横杠任意位置，输入法会重新弹出来（听力和口语都修了）\n· 原因是输入框还留着焦点、而且默认会「点别处就失焦」，这次两个问题一起解决"
+  "version": "0.30.7",
+  "versionCode": 42,
+  "url": "https://tinsouapp.com/download/tinsou-v0.30.7-arm64.apk",
+  "notes": "这一版修上架拼写的回归问题：\n· 键盘收起后再点卡片，输入法会重新弹出，而且字母能正常落在横杠上\n· 之前是「键盘弹了但打不进字」，原因是重建输入框把输入连接弄丢了\n· 听力和口语都修好了"
 }
