@@ -13,7 +13,7 @@
 | **口语练习**（橙） | 看中文 → 一个词一条横杠把英文拼出来（整词对变绿、错变红）→ 参考译文 + 标准发音 |
 
 **纯离线、零服务器、零账号**：学习记录和音频都在本机，打包成 APK 直接安装。
-当前版本 **v0.30.5**（versionCode 40）。官网下载用 `dist/tinsou-v0.30.4-arm64.apk`（23 MB，64 位机型），旧机型用 `-arm32.apk`；`dist/tinsou-v0.30.4.apk` 是通用包（61 MB，留作备份）。
+当前版本 **v0.30.6**（versionCode 41）。官网下载用 `dist/tinsou-v0.30.4-arm64.apk`（23 MB，64 位机型），旧机型用 `-arm32.apk`；`dist/tinsou-v0.30.4.apk` 是通用包（61 MB，留作备份）。
 
 - 官网：<https://tinsouapp.com/>
 - 下载：<https://github.com/nicktsang19/tinsou-site/releases/latest>
