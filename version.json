@@ -1,6 +1,6 @@
 {
-  "version": "0.30.7",
-  "versionCode": 42,
-  "url": "https://tinsouapp.com/download/tinsou-v0.30.7-arm64.apk",
-  "notes": "这一版修上架拼写的回归问题：\n· 键盘收起后再点卡片，输入法会重新弹出，而且字母能正常落在横杠上\n· 之前是「键盘弹了但打不进字」，原因是重建输入框把输入连接弄丢了\n· 听力和口语都修好了"
+  "version": "0.30.8",
+  "versionCode": 43,
+  "url": "https://tinsouapp.com/download/tinsou-v0.30.8-arm64.apk",
+  "notes": "这一版让拼写更准：\n· 输入法还在选字（组合输入）时先不判对错，横杠只显示正在输入，选完字才变绿/变红\n· 组合输入期间「提交」不可点，避免半成品被判定\n· 听力、口语都生效"
 }
