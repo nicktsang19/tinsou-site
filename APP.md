@@ -13,7 +13,7 @@
 | **口语练习**（橙） | 看中文 → 一个词一条横杠把英文拼出来（整词对变绿、错变红）→ 参考译文 + 标准发音 |
 
 **纯离线、零服务器、零账号**：学习记录和音频都在本机，打包成 APK 直接安装。
-当前版本 **v0.30.7**（versionCode 42）。官网下载用 `dist/tinsou-v0.30.4-arm64.apk`（23 MB，64 位机型），旧机型用 `-arm32.apk`；`dist/tinsou-v0.30.4.apk` 是通用包（61 MB，留作备份）。
+当前版本 **v0.30.7**（versionCode 42）。官网下载用 `dist/tinsou-v0.30.7-arm64.apk`（23 MB，64 位机型）。
 
 - 官网：<https://tinsouapp.com/>
 - 下载：<https://github.com/nicktsang19/tinsou-site/releases/latest>
@@ -75,15 +75,15 @@
 
 不注册、不登录、不收集个人信息，没有广告和第三方统计 SDK。
 
-- 学习记录、材料、设置只存在本机 SQLite / SharedPreferences；
-- 联网只发生在两件事：**取发音**（系统 TTS 不可用时向有道 / 百度 / Google 的公开接口要音频，不携带任何学习数据）、**检查更新**（GET 官网 version.json）；
+- 学习记录、材料、设置只存在本机；
+- 联网只发生在两件事：**取发音**（系统语音不可用时使用备用发音服务，不携带任何学习数据）、**检查更新**（读取官网版本清单）；
 - 完整政策见 <https://tinsouapp.com/privacy.html>，与 App 内「关于 → 隐私政策」一致。
 
 ## 技术栈
 
 - **Flutter 3.47 / Dart 3.13**，Material 3；`flutter_riverpod` 状态管理，`go_router` 路由
 - **sqflite**（原生 SQL，离线优先）存材料 / 单元 / 进度；`shared_preferences` 存设置
-- **flutter_tts** 系统语音优先，失败回退 `audioplayers` 播放网络发音（有道 → 百度 → Google，首次下载后缓存）
+- **flutter_tts** 系统语音优先，不可用时回退到网络发音；同一段文本只取一次音频并缓存在本机
 - `file_picker`（导入备份）、`share_plus`（导出备份）、`url_launcher`（检查更新 / 官网）、`sentry_flutter`（可选崩溃上报）
 - 只发布 **Android**（minSdk 24 / Android 7.0，targetSdk 36）；包名 `com.nicktsang.listening_app`
 
