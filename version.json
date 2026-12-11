@@ -1,6 +1,6 @@
 {
-  "version": "0.30.8",
-  "versionCode": 43,
-  "url": "https://tinsouapp.com/download/tinsou-v0.30.8-arm64.apk",
-  "notes": "这一版让拼写更准：\n· 输入法还在选字（组合输入）时先不判对错，横杠只显示正在输入，选完字才变绿/变红\n· 组合输入期间「提交」不可点，避免半成品被判定\n· 听力、口语都生效"
+  "version": "0.31.0",
+  "versionCode": 44,
+  "url": "https://tinsouapp.com/download/tinsou-v0.31.0-arm64.apk",
+  "notes": "这一版修了打卡日历的老问题：\n· 断档后重新打卡，以前的打卡痕迹不会再消失（历史永久保留）\n· 收藏、我的错误里的练习也计入当天计划，首页和日历同步变化\n· 同一题当天重复练只算一次，不重复计数"
 }
