@@ -1,6 +1,6 @@
 {
-  "version": "0.31.0",
-  "versionCode": 44,
-  "url": "https://tinsouapp.com/download/tinsou-v0.31.0-arm64.apk",
-  "notes": "这一版修了打卡日历的老问题：\n· 断档后重新打卡，以前的打卡痕迹不会再消失（历史永久保留）\n· 收藏、我的错误里的练习也计入当天计划，首页和日历同步变化\n· 同一题当天重复练只算一次，不重复计数"
+  "version": "0.32.0",
+  "versionCode": 45,
+  "url": "https://tinsouapp.com/download/tinsou-v0.32.0-arm64.apk",
+  "notes": "这一版可以在「添加材料」里直接导入文件：\n· 支持 TXT 与 Excel（.xlsx）：听力、口语都有\n· 导入前先预览，确认后再保存；重复的不会重复导入\n· TXT 自动识别 UTF-8 / GBK 编码"
 }
